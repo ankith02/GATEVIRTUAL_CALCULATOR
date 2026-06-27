@@ -1,0 +1,128 @@
+<div class="gate-wrapper">
+
+    <!-- Left Panel -->
+    <div class="side-panel">
+        <div class="logo-box">
+            <span>🧮</span>
+        </div>
+
+        <div class="side-icons">
+            <button>🏠</button>
+            <button>🕒</button>
+            <button>⭐</button>
+            <button>⚙</button>
+        </div>
+    </div>
+
+    <!-- Calculator -->
+    <div class="calculator">
+
+        <div class="header">
+
+            <div class="title">
+                <div class="logo">GC</div>
+
+                <div>
+                    <h2>GATE</h2>
+                    <h1>CALCULATOR</h1>
+                </div>
+            </div>
+
+            <div class="mode">
+                <label>
+                    <input
+                        type="radio"
+                        [(ngModel)]="angleMode"
+                        value="deg">
+                    DEG
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        [(ngModel)]="angleMode"
+                        value="rad">
+                    RAD
+                </label>
+            </div>
+        </div>
+
+        <!-- Display -->
+        <div class="display-panel">
+
+            <div class="expression">
+                {{ expression }}
+            </div>
+
+            <div class="result">
+                {{ result }}
+            </div>
+
+        </div>
+
+        <!-- Keys -->
+        <div class="keys">
+
+            <!-- Row 1 -->
+            <button (click)="mod()">mod</button>
+
+            <button (click)="mc()">MC</button>
+            <button (click)="mr()">MR</button>
+            <button (click)="ms()">MS</button>
+            <button (click)="mPlus()">M+</button>
+            <button (click)="mMinus()">M-</button>
+
+            <button class="danger" (click)="backspace()">⌫</button>
+            <button class="danger" (click)="clear()">C</button>
+            <button class="danger" (click)="applyFunction('negate')">+/-</button>
+            <button class="operator"(click)="applyFunction('sqrt')"> √</button>
+
+            <!-- Row 2 -->
+            <button (click)="applyFunction('sinh')">sinh</button>
+
+            <button (click)="applyFunction('cosh')">cosh</button>
+
+            <button (click)="applyFunction('tanh')">tanh</button>
+
+            <button (click)="applyFunction('exp')">Exp</button>
+            <button (click)="append('7')">7</button>
+            <button (click)="append('8')">8</button>
+            <button (click)="append('9')">9</button>
+            <button (click)="append('(')">(</button>
+            <button (click)="append(')')">)</button>
+            <button class="operator"(click)="append('/')">/</button>
+            <button class="operator"(click)="applyFunction('percent')">%</button>
+            <!-- Row 3 -->
+            <button (click)="applyFunction('asinh')">sinh⁻¹</button>
+            <button (click)="applyFunction('acosh')">cosh⁻¹</button>
+            <button (click)="applyFunction('atanh')">tanh⁻¹</button>
+            <button (click)="applyFunction('log2')">log₂x</button>
+            <button (click)="applyFunction('ln')">ln</button>
+            <button (click)="append('4')">4</button>
+            <button (click)="append('5')">5</button>
+            <button (click)="append('6')">6</button>
+            <button (click)="applyFunction('log')">log</button>
+            <button class="operator"(click)="append('*')">*</button>
+            <button class="operator"(click)="applyFunction('inverse')">1/x</button>
+            <!-- Row 4 -->
+            <button (click)="applyFunction('pi')">π</button><button (click)="applyFunction('e')">e</button>
+            <button (click)="applyFunction('fact')">n!</button>
+            <button (click)="powerMode()">xʸ</button>
+            <button (click)="applyFunction('cube')">x³</button><button (click)="applyFunction('square')">   x²</button>
+            <button (click)="append('1')">1</button><button (click)="append('2')">2</button><button (click)="append('3')">3</button>
+            <button class="operator"(click)="append('-')">−</button>
+            <button class="equal"(click)="calculate()">=</button>
+
+            <!-- Row 5 -->
+            <button (click)="applyFunction('sin')">sin</button>
+            <button (click)="applyFunction('cos')">cos</button>
+            <button (click)="applyFunction('tan')">tan</button>
+            <button (click)="applyFunction('sqrt')">√x</button>
+            <button (click)="applyFunction('cbrt')">∛x</button>
+            <button (click)="applyFunction('abs')">|x|</button>
+            <button class="zero"(click)="append('0')">0</button>
+            <button (click)="append('.')">.</button><button class="operator"(click)="append('+')"> +</button>
+
+        </div>
+    </div>
+</div>
